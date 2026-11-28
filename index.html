@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nikhil | Frontend Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav class="navbar">
+  <div class="logo">Personal Portfolio Website</div>
+  <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#resume">Resume</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button id="toggle" class="theme-btn"><i class="fas fa-moon"></i></button>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <p class="greeting">Hello, I'm</p>
+    <h1>Nikhil</h1>
+    <p class="tagline">Frontend Developer</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <h2 class="section-title">My Skills</h2>
+  <div class="skills-container">
+    <div class="skill-card"><i class="fab fa-html5"></i><span>HTML</span></div>
+    <div class="skill-card"><i class="fab fa-css3-alt"></i><span>CSS</span></div>
+    <div class="skill-card"><i class="fab fa-js"></i><span>JavaScript</span></div>
+    <div class="skill-card"><i class="fas fa-c"></i><span>C</span></div>
+    <div class="skill-card"><i class="fab fa-python"></i><span>Python</span></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <h2 class="section-title">My Projects</h2>
+  <div class="projects-grid">
+    <div class="project-card">
+      <div class="project-icon"><i class="fas fa-user"></i></div>
+      <h3>Personal Portfolio</h3>
+      <p>Modern personal portfolio website</p>
+      <a href="https://github.com/nikhilkakumanu143-netizen/-my-Personal-Portfolio-Website" target="_blank" class="project-link"><i class="fab fa-github"></i> View Code <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="project-card">
+      <div class="project-icon"><i class="fas fa-database"></i></div>
+      <h3>Data Management System</h3>
+      <p>Java-based application for managing and organizing data efficiently</p>
+      <a href="https://github.com/nikhilkakumanu143-netizen/student-management-system-using-java-" target="_blank" class="project-link"><i class="fab fa-github"></i> View Code <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="project-card">
+      <div class="project-icon"><i class="fas fa-comments"></i></div>
+      <h3>Communication Trainer</h3>
+      <p>Web application to improve communication skills</p>
+      <span class="coming-soon">In Progress</span>
+      <p>Here is the link to the project: <a href="file:///C:/Users/Hp/Documents/MY%20WORK/project%20work%20(for%20college)/INDEX.HTML" class="project-link"><i class="fas fa-external-link-alt"></i> Project Link</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume" class="section">
+  <h2 class="section-title">Resume</h2>
+  <div class="resume-container">
+    <p>Want to know more about my background?</p>
+    <a href="https://drive.google.com/file/d/1bsO0Onzw02hHpF27jtlERiazvzu7bgay/view?usp=drivesdk" class="btn">click here to view Resume</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2 class="section-title">Get In Touch</h2>
+  <div class="contact-info">
+    <a href="mailto:nikhilkakumanu143@gmail.com" class="contact-item">
+      <i class="fas fa-envelope"></i>
+      <span>nikhilkakumanu143@gmail.com</span>
+    </a>
+    <a href="tel:+917780261510" class="contact-item">
+      <i class="fas fa-phone"></i>
+      <span>+91 7780261</span>
+    </a>
+  </div>
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit" class="btn">Send Message</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Nikhil. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
